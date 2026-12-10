@@ -1,0 +1,14 @@
+{
+  "name": "amsaf-demo-grao",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site comercial da Grão & Afeto, cafeteria fictícia. Projeto demonstrativo da AMSAF.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node scripts/serve.mjs --watch",
+    "build": "node scripts/build.mjs",
+    "preview": "npm run build && node scripts/serve.mjs",
+    "fotos": "npm install --no-save sharp@0.34 && node scripts/fotos.mjs"
+  }
+}

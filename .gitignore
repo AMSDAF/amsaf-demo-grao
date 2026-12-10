@@ -1,0 +1,22 @@
+# dependências e build
+node_modules/
+dist/
+
+# fotografias originais (recuperadas do Unsplash por npm run fotos)
+originais/
+
+# ferramentas e documentos internos
+.claude/
+.impeccable/
+
+# editores, sistema e temporários
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+.env
+.env.*
+.wrangler/
+package-lock.json

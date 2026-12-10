@@ -1,0 +1,53 @@
+// Chave usada no site -> origem no Unsplash. `alt` descreve a imagem; `pos` é o foco do recorte; `perto` aproxima a miniatura do cardápio.
+const f = (pagina, origem, autor, alt, pos = '50% 50%', perto = 1) => ({ pagina, origem, autor, alt, pos, perto });
+export const fotos = {
+  // Ambiente
+  'a-balcao': f('D556jNpHQ70', '1768319303689-610f2cd83a3a', 'haungynphuc', 'Balcão de madeira diante de uma janela larga, com luminária acesa, moinho e um copo de café gelado'),
+  'a-coado': f('Ef_sr0yzQvk', '1768319303666-6cc0373b5424', 'haungynphuc', 'Xícaras de barro numa bandeja, ao lado do moinho de café'),
+  'a-jardim': f('FxcSWWu98Ys', '1777451441095-c7ef2f875929', 'haungynphuc', 'Pátio coberto, com mesas de madeira e muitas plantas'),
+  'a-janela': f('RmNska8X0Lg', '1777451440771-78cc641792a9', 'haungynphuc', 'Bancada junto à janela, com banquinhos e vasos de planta'),
+  'a-salao': f('dVs3cwaVBog', '1786467544796-b9b204eef307', 'haungynphuc', 'Salão com janelas altas, mesinhas e luz natural'),
+  'a-vitrine': f('fL3C8mZyp68', '1786767346265-6bfe8e9d313d', 'haungynphuc', 'Balcão com vitrine de madeira e prateleiras de potes'),
+  'a-graos': f('3Q7FwEylARs', '1777451440988-3995bb93f78f', 'haungynphuc', 'Pacotes de café numa prateleira de madeira, ao sol'),
+  'a-recados': f('YnxhK_n7Dv4', '1777451440780-10c883e66ac2', 'haungynphuc', 'Bilhetes de papel pendurados na parede, iluminados pelo sol'),
+  'a-mural': f('l4X0h8EBKxw', '1777451440787-9e12f2800e43', 'haungynphuc', 'Parede coberta de bilhetes, entre as folhas de uma planta'),
+  'a-gato': f('5elnXcPWh7M', '1786767346266-a8c1bb366661', 'haungynphuc', 'Gato caramelo deitado em almofadas, olhando para a câmera'),
+  'a-brinde': f('71u2fOofI-U', '1510972527921-ce03766a1cf1', 'nate_dumlao', 'Três pessoas brindam com café sobre uma mesa com croissants'),
+  'a-mesa': f('sQ5pE789Zjw', '1647730324642-fe9bc41b17ae', 'idbronskiy', 'Mesa redonda vista de cima, com xícaras, bules e croissant'),
+  'a-massa': f('EwoWVOnqiD8', '1652283321083-2cd00f323384', 'skylerewing', 'Mãos moldam massa de pão numa bancada enfarinhada'),
+  'a-colheita': f('_52HIVAyJvU', '1790492486328-5cf736883252', 'renteriaroberto', 'Mãos num cesto cheio de cerejas de café recém-colhidas'),
+  'a-leite': f('1C5EaCXKQ_M', '1775818184784-ba1ffdcb41e0', 'raymondpetrik', 'Leite vaporizado sendo despejado numa xícara'),
+  'a-manha': f('HKmBzQDkvgI', '1555172375-56a199d6164d', 'tubongmagu', 'Mesinha ao lado da janela, com café, dois copos de água e uma planta'),
+  // Cafés especiais
+  'p-espresso': f('a60KkrlrVOo', '1780403919351-0bb520923fed', '___atmos', 'Espresso numa xícara rosa, sobre uma cadeira de madeira', '45% 42%', 1.3),
+  'p-cappuccino': f('5nYLHK68TLM', '1760175445000-0e01e193d1cd', 'unidentifieduser', 'Cappuccino com desenho de folha, numa mesa redonda de madeira', '72% 50%', 1.25),
+  'p-flat': f('5cC8kzR_b6o', '1659553653381-d98d2a831b8c', 'timwildsmith', 'Flat white numa xícara azul-esverdeada, em mesa de madeira ao ar livre'),
+  'p-latte': f('WZGdx3K3_tw', '1615860291946-62f346ab7e63', 'kobbymendez', 'Caneca de cerâmica com café fumegante', '60% 78%', 1.5),
+  'p-coado': f('ZMnBy_vwlCY', '1573518378653-55e125da29e5', 'jamievlong', 'Café coado em filtro de papel, sobre a balança'),
+  'p-prensa': f('FsbyRrEXBOI', '1758196305629-b65aed3c0fa0', 'ilincaroman', 'Prensa francesa e um copo d’água sobre a mesa', '44% 72%', 1.4),
+  'p-mocha': f('GT5klubwZhI', '1762402519375-a29d7971a761', 'mindddd', 'Xícara vista de perto, com leite vaporizado e cacau polvilhado'),
+  // Bebidas geladas
+  'p-gelado': f('nNuUkMvM7Yw', '1766742736251-c09289fb7474', 'haungynphuc', 'Café gelado com leite visto de cima, em mesa de madeira'),
+  'p-creme': f('UKKvqCH653U', '1784708393572-97be824ba36a', 'haungynphuc', 'Café gelado com creme e canela, num copo sobre descanso verde'),
+  'p-pessego': f('8idbenE_o34', '1784735694656-ef826e97de4e', 'haungynphuc', 'Soda de pêssego com gelo, ao lado da janela', '56% 72%', 1.6),
+  'p-mate': f('OMmamwFsTbQ', '1785950179230-2f3bc95cc2af', 'haungynphuc', 'Chá gelado cor de âmbar num copo alto', '50% 62%', 1.5),
+  'p-coldbrew': f('SAcEWGdT0SM', '1630184799082-05623dbdc7f7', 'zacsopak', 'Cold brew com gelo visto de cima, sob luz de persiana'),
+  'p-matcha': f('XSdoqY8ssbs', '1775891395012-b9edf8cecc1b', 'juansaavma', 'Matcha gelado em camadas, num copo baixo', '50% 48%', 1.7),
+  // Confeitaria
+  'p-croissant': f('HMIrv2BrZ6Q', '1620124302502-9143f273d860', 'montatip', 'Croissant num prato de cerâmica, ao lado de um café'),
+  'p-canela': f('2TjheStF70o', '1766350731223-79313d2e68e5', 'ezgideliklitas', 'Rolinho de canela num prato, com caneca e flores junto à janela', '42% 96%', 1.9),
+  'p-laranja': f('Vnw2S0Fz0EY', '1760088256137-97c71edaa281', 'musajaved', 'Bolinho com creme e laranja, ao lado de um café com leite'),
+  'p-banana': f('Nlg1fNLnFJg', '1774987703209-c7c505076b14', 'leoziaja', 'Fatia de bolo num prato branco, com café preto', '34% 56%', 1.4),
+  'p-queijo': f('mOedSrS6qS0', '1559141680-d0bd7bc5af84', 'rodolfoallen', 'Pães de queijo num prato, com cafezinho ao fundo', '50% 80%', 1.4),
+  'p-cheesecake': f('7yhu6txevQA', '1676300185983-d5f242babe34', 'orkunorcan', 'Fatia de cheesecake com calda vermelha e xícara de chá', '55% 72%', 1.2),
+  'p-cookie': f('_rJpLALXsZw', '1782852232336-feb9db2fcb03', 'olegbrsnv', 'Cookies com gotas de chocolate'),
+  'p-chocolate': f('WdeOiV7e_sM', '1682596044375-eb3c629fd9e9', 'le_y0u', 'Fatia de bolo de chocolate, com flores secas ao fundo', '32% 88%', 1.9),
+  // Brunch
+  'p-abacate': f('P7oGUDHswIA', '1719520670204-dbe1903a789f', 'iam_aspencer', 'Torrada com abacate e dois ovos pochês', '50% 58%', 1.3),
+  'p-benedict': f('HWse0SyIa-I', '1719520670203-66cbc1145833', 'iam_aspencer', 'Ovo beneditino servido num prato branco', '78% 40%', 1.8),
+  'p-panqueca': f('ayDgOaE933A', '1775649608909-f59208c4251c', 'paolobici', 'Pilha de panquecas com calda de frutas escuras'),
+  'p-rabanada': f('h1pOELz_gcs', '1775154955132-e6e4c81f5e60', 'siorraidh', 'Rabanada servida com fruta, em mesa com café e flores', '42% 88%', 1.35),
+  'p-granola': f('qj_zfYm-sdI', '1692071106919-01bc0b9b0919', 'natalie_behn', 'Tigela de iogurte com granola e amoras', '58% 64%', 1.5),
+  'p-tostado': f('nU8e2R6RaI0', '1709689156424-16fe0e05b47b', 'shuvrosettledown', 'Sanduíche tostado cortado em triângulos'),
+  'p-ovos': f('0-6NhJGqi5E', '1680022240779-80cc459d4021', 'reddfrancisco', 'Croissant com ovos mexidos e brotos'),
+};
