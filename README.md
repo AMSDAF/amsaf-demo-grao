@@ -46,7 +46,7 @@ Com `prefers-reduced-motion`, as trocas são imediatas.
 
 ## Publicação no Cloudflare Pages
 
-Ainda não publicado. Configuração prevista:
+No ar em <https://grao.amsaf.com.br>. Cada envio para a `main` publica uma nova versão.
 
 | Configuração | Valor |
 |---|---|
@@ -63,7 +63,7 @@ Ainda não publicado. Configuração prevista:
 
 ## Privacidade
 
-A conversa da página Visite é simulada: nada é enviado nem guardado. O código não usa cookies, analytics nem recursos de terceiros.
+A conversa da página Visite é simulada: nada é enviado nem guardado. O código não usa cookies, analytics nem recursos de terceiros. Se o Cloudflare inserir o script do Web Analytics, a CSP de `public/_headers` o bloqueia.
 
 ## Créditos e licenças
 
